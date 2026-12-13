@@ -113,9 +113,6 @@ A list of companies that have paid Developer Community Writer Programs.
 - [Software Testing Help](https://www.softwaretestinghelp.com/become-an-author/) - $200 -$600 per article.
   > Create tutorials on a wide range of topics about Quality Assurance (QA) testing.
 
-- [SQLShack](https://www.sqlshack.com/about-us/) - $200 per piece
-  > Technical focused articles on SQL Server and related technologies.
-
 - [TestSigma](https://testsigma.com/testsigma-writers-program) - $300+ per article
   > Technical tutorials, guides, opinions and case studies on testing automation.
 
@@ -134,6 +131,9 @@ A list of companies that have paid Developer Community Writer Programs.
 - [Solace](https://solace.com/scholars/) - $300 per piece
   > The Scholars page states "Submissions Paused – Program Under Construction".
 
+- [SQLShack](https://www.sqlshack.com/about-us/) - $200 per piece
+  > Technical focused articles on SQL Server and related technologies.
+  
 - [StackOverflow](https://stackoverflow.blog/2020/01/27/blog-contributor-guidelines/?cb=1) - $500 per piece
   > The contributor guidelines now carry an editor's note: not currently accepting unsolicited pitches.
 
